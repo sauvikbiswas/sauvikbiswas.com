@@ -17,7 +17,7 @@ tags:
 
 [Intermission 1]({{< relref "posts/learning-oauth-2-intermission-01" >}}) mapped the **commercial** landscape after the OAuth+OIDC spine ([v07]({{< relref "posts/learning-oauth-2-07" >}})): who sells identity, how pricing works, and where `:25001` / `:25000` / `:25002` map to production. v08–v10 add the **delegation** mechanics the vendor "machine IAM" section pointed at: JWKS trust, audience binding, and token exchange.
 
-[v11]({{< relref "posts/learning-oauth-2-11" >}}) is where the series returns to its original motivation from [v01]({{< relref "posts/learning-oauth-2-01" >}}): agents and [Model Context Protocol (MCP)](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) authorization. That jump is large enough for a second pause — no new code version, just architecture, threat-model, and **market** context before implementing MCP in the lab.
+v11 is where the series returns to its original motivation from [v01]({{< relref "posts/learning-oauth-2-01" >}}): agents and [Model Context Protocol (MCP)](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) authorization. That jump is large enough for a second pause — no new code version, just architecture, threat-model, and **market** context before implementing MCP in the lab.
 
 This post connects what we already built to what MCP expects, and maps where vendors are placing bets (authorization servers, OAuth middleware, MCP gateways, IdP extensions). If v01–v07 taught "who logged in?", and v08–v10 taught "which API may accept this token, and who may swap it for another?", MCP asks "how does a tool runtime obtain and use that token without a human in the loop on every call — and who gets paid to run that infrastructure?"
 
