@@ -1,6 +1,6 @@
 ---
 title: "Intermission: Agents, Consent, and the MCP Authorization Model"
-date: 2027-07-24
+date: 2026-07-24
 categories: 
   - "coding"
   - "software"
